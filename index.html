@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile Checkout</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="mesh-background">
+      <div class="glow-sphere sphere-1"></div>
+      <div class="glow-sphere sphere-2"></div>
+      <div class="glow-sphere sphere-3"></div>
+      <div class="noise-texture"></div>
+    </div>
+
+    <div class="phone-container">
+      <header class="app-header">
+        <a href="#" class="back-action-3d">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </a>
+        <h1>Checkout</h1>
+        <div class="cart-dot"></div>
+      </header>
+
+      <main class="scrollable-content">
+        <section class="section-3d floating-anim">
+          <div class="label-row">
+            <span class="category-tag">Delivery Address</span>
+            <button class="edit-btn">Change</button>
+          </div>
+          <div class="address-detail">
+            <div class="icon-pin">📍</div>
+            <p>123 Lake Street, District 2, Ho Chi Minh City</p>
+          </div>
+        </section>
+
+        <section class="items-section">
+          <h2 class="sub-title">Order Items</h2>
+          
+          <article class="product-card-3d">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200" alt="Headphones">
+            </div>
+            <div class="product-info">
+              <h3>Wireless Headphones</h3>
+              <div class="product-meta">
+                <span class="price-tag">$79.00</span>
+                <span class="qty-tag">x1</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card-3d">
+            <div class="product-img">
+              <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=200" alt="Phone Stand">
+            </div>
+            <div class="product-info">
+              <h3>Aluminum Phone Stand</h3>
+              <div class="product-meta">
+                <span class="price-tag">$24.00</span>
+                <span class="qty-tag">x2</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="payment-area">
+          <h2 class="sub-title">Payment Method</h2>
+          <div class="payment-grid">
+            <label class="pay-item">
+              <input type="radio" name="payment" checked>
+              <div class="pay-card">
+                <div class="pay-icon">💳</div>
+                <span>Card</span>
+              </div>
+            </label>
+            <label class="pay-item">
+              <input type="radio" name="payment">
+              <div class="pay-card">
+                <div class="pay-icon">📱</div>
+                <span>E-Wallet</span>
+              </div>
+            </label>
+            <label class="pay-item">
+              <input type="radio" name="payment">
+              <div class="pay-card">
+                <div class="pay-icon">💵</div>
+                <span>Cash</span>
+              </div>
+            </label>
+          </div>
+        </section>
+      </main>
+
+      <footer class="sticky-footer">
+        <div class="summary-row">
+          <span class="total-text">Total Payment</span>
+          <span class="total-amount">$103.00</span>
+        </div>
+        <button class="btn-confirm-3d">
+          <div class="btn-face">PLACE ORDER</div>
+        </button>
+      </footer>
+    </div>
+  </body>
+</html>
